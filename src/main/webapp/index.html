@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bai tap Servlet</title>
+    </head>
+    <body>
+        <h1>BAI TAP SERVLET</h1>
+
+        <h3>Bai 1: HelloServlet</h3>
+        <a href="hello">Chay HelloServlet</a>
+
+        <hr/>
+
+        <h3>Bai 2: GreetingServlet</h3>
+        <a href="greet?name=An">Chao An</a>
+        <a href="greet?name=Binh">Chao Binh</a>
+        <form action="greet" method="get" style="display:inline;">
+            <input type="text" name="name" placeholder="Ten" required>
+            <button type="submit">Gui</button>
+        </form>
+
+        <hr/>
+
+        <h3>Bai 3: Tinh tong hai so</h3>
+        <form action="sum" method="post">
+            So a: <input type="number" name="a" required><br>
+            So b: <input type="number" name="b" required><br>
+            <button type="submit">Tinh tong</button>
+        </form>
+
+        <hr/>
+
+        <h3>Bai 4: Form dang nhap</h3>
+        <form action="login" method="post">
+            Username: <input type="text" name="username" value="admin" required><br>
+            Password: <input type="password" name="password" value="123" required><br>
+            <button type="submit">Dang nhap</button>
+        </form>
+
+        <hr/>
+
+        <h3>Bai 5: Danh sach nguoi dung</h3>
+        <a href="users">Xem danh sach</a>
+
+        <hr/>
+
+          <h3>Bai 6: Quan ly Session</h3>
+        <form action="login-session" method="post">
+            Username: <input type="text" name="username" required><br>
+            Password: <input type="password" name="password" required><br>
+            <button type="submit">Dang nhap (Session)</button>
+        </form>
+        <a href="home">Trang chu (Sau khi dang nhap)</a>
+    </body>
+</html>
